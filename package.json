@@ -29,7 +29,7 @@
 		"@types/react-dom": "18.2.7",
 		"@vitejs/plugin-react": "6.3.0",
 		"autoprefixer": "10.7.1",
-		"concurrently": "10.0.7",
+		"concurrently": "10.1.0",
 		"eslint": "9.39.5",
 		"eslint-plugin-react": "7.37.5",
 		"globals": "17.15.0",
